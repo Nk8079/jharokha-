@@ -36,14 +36,14 @@
   <body>
     <header class="bg-[#f4e1de] sticky top-0 z-1">
       <div
-        class="border-red border-b-2 max-w-[1536px] mx-auto text-[30px] font-[Romanesco] text-[#86363b] w-full py-3 px-10 justify-between flex items-center"
+        class="border-red border-b-2 max-w-[1536px] mx-auto text-[30px] font-[Romanesco] text-[#86363b] py-3 px-5 sm:px-10 flex justify-between items-center"
       >
         <div class="flex gap-2 items-center bg-[#F4elde]">
           <img class="w-12" src="images/tab-2.png" alt="logo" />
           <p>JHAROKHA</p>
         </div>
         <div>
-          <ul class="flex gap-6 text-[25px]">
+          <ul class="hidden sm:flex gap-6 text-[25px]">
             <li
               class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de]"
             >
@@ -52,7 +52,7 @@
             <li
               class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de]"
             >
-              <a href="">About</a>
+              <a href="about.html">About</a>
             </li>
             <li
               class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de]"
@@ -62,7 +62,7 @@
             <li
               class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de]"
             >
-              <a href="">Pricing</a>
+              <a href="demo.html">Pricing</a>
             </li>
             <li
               class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de]"
@@ -71,7 +71,7 @@
             </li>
           </ul>
         </div>
-        <div class="bg-[#F4elde] lg:hidden">
+        <div class="bg-[#F4elde] sm:hidden">
           <i class="fa-solid fa-bars"></i>
         </div>
       </div>
@@ -79,62 +79,234 @@
     <main>
       <!-- hero section -->
       <section class="bg-[#f4e1de] py-7">
-        <div
-          class="max-w-[1536px] mx-auto px-10 flex flex-row-reverse justify-between"
-        >
-          <div class="">
-            <img src="images/tab-2.png" alt="hero image" />
-          </div>
-          <div class="py-25 px-10">
-            <h1
-              class="font-[cursive] text-[60px] text-red-900 font-extrabold text-base/7"
-            >
-              Jarokha
-            </h1>
-            <div class="flex">
-              <img src="images/muchhh.png" class="w-[230px]" alt="" />
-              <h2 class="font-[Bodoni Moda] text-[60px] text-red-900 font-bold">
-                Salon
-              </h2>
+        <div class="max-w-[1536px] mx-auto">
+          <div class="px-10 sm:flex sm:gap-10 justify-between">
+            <div class="sm:py-25 sm:pt-35 px-5 lg:px-10">
+              <h1
+                class="font-[cursive] text-[50px] sm:text-[60px] text-red-900 font-extrabold text-base/7"
+              >
+                Jarokha
+              </h1>
+              <div class="flex">
+                <img
+                  src="images/muchhh.png"
+                  class="w-[150px] lg:w-[230px]"
+                  alt=""
+                />
+                <h2
+                  class="font-[Bodoni Moda] text-[50px] sm:text-[60px] text-red-900 font-bold"
+                >
+                  Salon
+                </h2>
+              </div>
+              <p class="sm:text-[20px] text-red-900 font-bold">
+                ________The Place Of Beauty________
+              </p>
+              <button
+                class="relative px-4 py-2 border rounded-full text-red-900 text-[9px] sm:text-[12px] font-bold my-3 sm:my-5 mx-17 transition duration-700 hover:bg-[#713F3F] hover:text-[#f4e1de] overflow-hidden"
+              >
+                Book Appointment
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
             </div>
-            <p class="text-[20px] text-red-900 font-bold">
-              ________The Place Of Beauty________
-            </p>
-            <button
-              class="relative px-4 py-2 border rounded-full text-red-900 font-bold my-5 mx-17 transition duration-700 hover:bg-[#713F3F] hover:text-[#f4e1de] overflow-hidden"
-            >
-              Book Appointment
-              <i class="fa-solid fa-arrow-right"></i>
-            </button>
+            <div class="">
+              <img src="images/tab-2.png" alt="hero image" />
+            </div>
           </div>
-        </div>
-        <div class="py-5">
-          <ul
-            class="flex gap-25 text-center place-content-center-safe text-[20px] text-[#713F3F] font-bold"
-          >
-            <li>
-              <i class="fa-solid fa-scissors rotate-[270deg] text-[30px]"></i
-              ><br />
-              <p>Expert Stylists</p>
-            </li>
-            <li>
-              <i class="fa-solid fa-spa text-[30px]"></i><br />
-              <p>Premium Care</p>
-            </li>
-            <li>
-              <i class="fa-solid fa-gem text-[30px]"></i><br />
-              <p>Modern Experience</p>
-            </li>
-            <li>
-              <i class="fa-regular fa-face-smile text-[30px]"></i><br />
-              <p>100% satisfaction</p>
-            </li>
-          </ul>
+          <div class="sm:py-5">
+            <ul
+              class="grid grid-cols-2 lg:grid-cols-4 gap-10 sm:gap-25 px-5 mx-auto text-center place-content-center-safe text-[20px] text-[#713F3F] font-bold"
+            >
+              <li>
+                <i class="fa-solid fa-scissors rotate-[270deg] text-[30px]"></i
+                ><br />
+                <p>Expert Stylists</p>
+              </li>
+              <li>
+                <i class="fa-solid fa-spa text-[30px]"></i><br />
+                <p>Premium Care</p>
+              </li>
+              <li>
+                <i class="fa-solid fa-gem text-[30px]"></i><br />
+                <p>Modern Experience</p>
+              </li>
+              <li>
+                <i class="fa-regular fa-face-smile text-[30px]"></i><br />
+                <p>100% satisfaction</p>
+              </li>
+            </ul>
+          </div>
         </div>
       </section>
       <hr />
 
-      
+      <!-- About Section -->
+      <section class="bg-[#FAF3EF]">
+        <div class="max-w-[1536px] mx-auto py-20 grid grid-cols-1 lg:grid-cols-2">
+          <div class="">
+            <div
+              class="p-5 w-80 sm:w-90 mx-10 sm:ml-55 lg:ml-20 rounded-t-full border-10 border-[#c1806c] rounded-xl hover:scale-105 sm:hover:scale-115 duration-500"
+            >
+              <img
+                class="w-80 rounded-t-full"
+                src="images/Golden Jharokha.png"
+                alt=""
+              />
+            </div>
+            
+          </div>
+          <div>
+            <div class="px-5 pt-10 text-center sm:px-20">
+              <div class="sm:pl-45 lg:pl-35">
+                <div class=" flex text-center">
+                <div class="w-[100px]">
+                  <img src="images/logo11.png" alt="" />
+                </div>
+                <div class="">
+                  <h2 class="text-[40px] font-bold font-[serif]">Jharokha</h2>
+                  <p class="text-lg font-[serif]">____Unisex Salon____</p>
+                </div>
+              </div>
+              </div>
+              <div class="py-10">
+                <h3 class="text-xl">__________ABOUT US__________</h3>
+                <p
+                  class="text-4xl font-extrabold text-red-500 font-[serif] py-[20px]"
+                >
+                  More Than a Salon...
+                </p>
+                <p class="text-5xl font-extrabold text-black font-[serif]">
+                  It's a Experience
+                </p>
+              </div>
+              <div>
+                <p>
+                  At Jharokha Salon, we believe beauty is not just about looks, but about confidence. Inspired by timeless Rajasthani hospitality and modern artistry, our expert team brings you the perfect blend of style, care, and self-love with premium services for both men & women.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <hr />
+
+      <!-- services section -->
+      <section class="py-10 bg-[#f4e1de]">
+        <div class="max-w-[1536px] mx-auto text-center">
+         
+          <h2 class="py-3 text-red-900 text-[50px] font-bold font-[serif]">
+            SERVICE OFFERINGS
+          </h2>
+          <p class="py-2 text-black text-[20px] font-bold font-[serif]">
+            Look Good <i class="fa-solid fa-diamond"></i> Feel Great
+            <i class="fa-solid fa-diamond"></i> Be You
+          </p>
+          <div>
+            <div class="px-15 sm:pl-20 sm:pl-1 sm:gap-x-15 lg:px-50 py-5 grid justify-center grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mx-auto">
+              <div class="w-70 place-items-center hover:scale-110 duration-700 bg-[#FAF3EF] p-2 rounded-xl">
+                <img
+                  class="h-60 w-60 border border-2 border-red-900"
+                  src="images/ser 01.avif"
+                  alt=""
+                />
+                <div class="p-3">
+                  <h4 class="bg-[#fce1d3] text-red-900 py-2 px-5 rounded-full">
+                    Haircuts & Styling
+                  </h4>
+                </div>
+              </div>
+              <div class="w-70 place-items-center hover:scale-110 duration-700 bg-[#FAF3EF] p-5 rounded-xl">
+                <img
+                  class="h-60 w-60 border border-2 border-red-900"
+                  src="images/ser 02.jpeg"
+                  alt=""
+                />
+                <div class="p-3">
+                  <h4 class="bg-[#fce1d3] text-red-900 py-2 px-5 rounded-full">
+                    Hair Care for Women
+                  </h4>
+                </div>
+              </div>
+              <div class="w-70 place-items-center hover:scale-110 duration-700 bg-[#FAF3EF] p-5 rounded-xl">
+                <img
+                  class="h-60 w-60 border border-2 border-red-900"
+                  src="images/ser 03.avif"
+                  alt=""
+                />
+                <div class="p-3">
+                  <h4 class="bg-[#fce1d3] text-red-900 py-2 px-5 rounded-full">
+                    Skin Care & Facials
+                  </h4>
+                </div>
+              </div>
+              <div class="w-70 place-items-center hover:scale-110 duration-700 bg-[#FAF3EF] p-5 rounded-xl">
+                <img
+                  class="h-60 w-60 border border-2 border-red-900"
+                  src="images/ser 04.jpeg"
+                  alt=""
+                />
+                <div class="p-3">
+                  <h4 class="bg-[#fce1d3] text-red-900 py-2 px-5 rounded-full">
+                    Makeup & Bridal Makeup
+                  </h4>
+                </div>
+              </div>
+              <div class="w-70 place-items-center hover:scale-110 duration-700 bg-[#FAF3EF] p-5 rounded-xl">
+                <img
+                  class="h-60 w-60 border border-2 border-red-900"
+                  src="images/ser 05.avif"
+                  alt=""
+                />
+                <div class="p-3">
+                  <h4 class="bg-[#fce1d3] text-red-900 py-2 px-5 rounded-full">
+                    Beard Grooming & Shaving
+                  </h4>
+                </div>
+              </div>
+              <div class="w-70 place-items-center hover:scale-110 duration-700 bg-[#FAF3EF] p-5 rounded-xl">
+                <img
+                  class="h-60 w-60 border border-2 border-red-900"
+                  src="images/ser 06.jpeg"
+                  alt=""
+                />
+                <div class="p-3">
+                  <h4
+                    class="bg-[#fce1d3] text-[15px] text-red-900 py-2 px-5 rounded-full"
+                  >
+                    Heir Treatments & Smoothening
+                  </h4>
+                </div>
+              </div>
+              <div class="w-70 place-items-center hover:scale-110 duration-700 bg-[#FAF3EF] p-5 rounded-xl">
+                <img
+                  class="h-60 w-60 border border-2 border-red-900"
+                  src="images/ser 07.jpeg"
+                  alt=""
+                />
+                <div class="p-3">
+                  <h4 class="bg-[#fce1d3] text-red-900 py-2 px-5 rounded-full">
+                    Nail Care & Art
+                  </h4>
+                </div>
+              </div>
+              <div class="w-70 place-items-center hover:scale-110 duration-700 bg-[#FAF3EF] p-5 rounded-xl">
+                <img
+                  class="h-60 w-60 border border-2 border-red-900"
+                  src="images/ser 08.avif"
+                  alt=""
+                />
+                <div class="p-3">
+                  <h4 class="bg-[#fce1d3] text-red-900 py-2 px-5 rounded-full">
+                    Spa & More Services
+                  </h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- pricing section -->
     </main>
   </body>
 </html>
