@@ -36,50 +36,558 @@
     <!-- Header  -->
     <header class="bg-[#f4e1de] sticky top-0 z-1">
       <div
-        class="border-red border-b-2 max-w-[1536px] mx-auto text-[30px] font-[Romanesco] text-[#86363b] w-full py-3 px-10 justify-between flex items-center"
+        class="border-red border-b-2 max-w-[1536px] mx-auto text-[30px] font-[Romanesco] text-[#86363b] py-3 px-5 sm:px-10 flex justify-between items-center"
       >
         <div class="flex gap-2 items-center bg-[#F4elde]">
-          <img class="w-12" src="images/tab-2.png" alt="logo" />
-          <p>JHAROKHA</p>
+          <a href="index.html"
+            ><img class="w-12" src="images/tab-2.png" alt="logo"
+          /></a>
+          <a href="index.html"><p>JHAROKHA</p></a>
         </div>
         <div>
-          <ul class="flex gap-6 text-[25px]">
+          <ul class="hidden sm:flex gap-6 text-[25px]">
             <li
-              class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de]"
+              class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de] cursor-pointer"
             >
               <a href="index.html">Home</a>
             </li>
             <li
-              class="px-4 rounded-full border transition duration-700 bg-[#86363b] text-[#f4e1de]"
+              class="px-4 rounded-full border transition duration-700 bg-[#86363b] text-[#f4e1de] cursor-pointer"
             >
               <a href="about.html">About</a>
             </li>
             <li
-              class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de]"
+              class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de] cursor-pointer"
             >
               <a href="">Services</a>
             </li>
             <li
-              class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de]"
+              class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de] cursor-pointer"
             >
-              <a href="">Pricing</a>
+              <a href="pricing.html">Pricing</a>
             </li>
             <li
-              class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de]"
+              class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de] cursor-pointer"
             >
               <a href="">Contact</a>
             </li>
           </ul>
         </div>
-        <div class="bg-[#F4elde] lg:hidden">
+        <div class="bg-[#F4elde] sm:hidden">
           <i class="fa-solid fa-bars"></i>
         </div>
       </div>
     </header>
+    <main>
+      <!-- hero section  -->
+      <section class="w-full bg-[#f4e1de] py-20 text-center">
+        <div class="max-w-[1536px] mx-auto">
+          <p class="text-[#86363b] font-semibold mb-6">
+            <a href="index.html">Home</a>
+            <i class="fa-solid fa-diamond text-[10px]"></i>
+            <span class="font-bold">About Us</span>
+          </p>
+          <p
+            class="font-['Romanesco'] text-[34px] md:text-[42px] text-[#B59410] mb-2"
+          >
+            The Heritage of Elegance
+          </p>
+          <h1
+            class="font-['Bodoni_Moda'] text-4xl sm:text-5xl md:text-6xl font-bold text-[#86363b]"
+          >
+            A Window Into Timeless Beauty
+          </h1>
+          <p
+            class="font-['Playfair_Display'] py-5 font-bold tracking-widest text-sm sm:text-base uppercase text-[#86363b]"
+          >
+            ------The Place Of Beauty------
+          </p>
+          <p
+            class="text-[#713F3F] text-base sm:text-lg md:text-xl lg:px-120 leading-relaxed"
+          >
+            Inspired by the ornate royal
+            <span
+              class="italic font-['Playfair_Display'] font-semibold text-[#86363b]"
+              >Jharokhas</span
+            >
+            of Rajasthan, our unisex sanctuary blends regal hospitality with
+            contemporary hair, skin, and bridal artistry.
+          </p>
 
-    <!-- hero section  -->
-    <section class="w-full bg-[#f4e1de] py-10">
-      <div class="max-w-[1536px] border mx-auto py-20"></div>
-    </section>
+          <!-- cards  -->
+          <div
+            class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 max-w-5xl mx-auto"
+          >
+            <!-- card 01 -->
+            <div
+              class="bg-[#fdf8f7]/80 border border-[#d9b690] rounded-2xl p-5 text-center shadow-sm hover:-translate-y-1 transition-transform duration-300"
+            >
+              <p
+                class="font-['Bodoni_Moda'] text-3xl sm:text-4xl font-bold text-[#86363b]"
+              >
+                10+
+              </p>
+              <p
+                class="text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#713F3F] mt-1"
+              >
+                Years of Artistry
+              </p>
+            </div>
+
+            <!-- card 02 -->
+            <div
+              class="bg-[#fdf8f7]/80 border border-[#d9b690] rounded-2xl p-5 text-center shadow-sm hover:-translate-y-1 transition-transform duration-300"
+            >
+              <p
+                class="font-['Bodoni_Moda'] text-3xl sm:text-4xl font-bold text-[#B59410]"
+              >
+                15k+
+              </p>
+              <p
+                class="text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#713F3F] mt-1"
+              >
+                Happy Guests
+              </p>
+            </div>
+
+            <!-- card 03 -->
+            <div
+              class="bg-[#fdf8f7]/80 border border-[#d9b690] rounded-2xl p-5 text-center shadow-sm hover:-translate-y-1 transition-transform duration-300"
+            >
+              <p
+                class="font-['Bodoni_Moda'] text-3xl sm:text-4xl font-bold text-[#86363b]"
+              >
+                25+
+              </p>
+              <p
+                class="text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#713F3F] mt-1"
+              >
+                Master Stylists
+              </p>
+            </div>
+
+            <!-- card 04 -->
+            <div
+              class="bg-[#fdf8f7]/80 border border-[#d9b690] rounded-2xl p-5 text-center shadow-sm hover:-translate-y-1 transition-transform duration-300"
+            >
+              <p
+                class="font-['Bodoni_Moda'] text-3xl sm:text-4xl font-bold text-[#B59410]"
+              >
+                100%
+              </p>
+              <p
+                class="text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#713F3F] mt-1"
+              >
+                Organic & Luxury Care
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <hr />
+      <!-- our story section  -->
+      <section class="w-full bg-[#f4e1de] py-7">
+        <div
+          class="max-w-[1536px] mx-auto grid grid-cols-1 lg:grid-cols-2 items-center"
+        >
+          <!-- image part  -->
+
+          <div
+            class="p-5 text-center w-80 sm:w-90 mx-10 sm:ml-55 lg:ml-40 rounded-t-full border-10 border-[#c1806c] rounded-xl"
+          >
+            <img
+              class="w-80 rounded-t-full border border-3 border-[#B59410]"
+              src="images/back hair 11.jpeg"
+              alt=""
+            />
+            <p class="font-['Romanesco'] text-3xl text-[#86363b]">Jharokha</p>
+            <p
+              class="text-[11px] uppercase tracking-[0.25em] text-[#713F3F] font-semibold"
+            >
+              Unisex Salon
+            </p>
+          </div>
+
+          <!-- story part -->
+          <div class="px-10 lg:pr-35">
+            <div
+              class="inline-flex items-center gap-3 px-4 py-1.5 my-5 rounded-full bg-[#f4e1de] border border-[#86363b]/30 text-[#86363b]"
+            >
+              <p class="text-xs sm:text-sm font-bold tracking-widest uppercase">
+                <i class="fa-solid fa-crown text-[#B59410] text-sm"></i> Our
+                Story & Philosophy
+              </p>
+            </div>
+            <h2
+              class="font-['Playfair_Display'] text-3xl sm:text-4xl md:text-5xl font-bold text-[#86363b] leading-tight"
+            >
+              More Than a Salon... <br />
+              <span class="text-[#4a2225] font-extrabold"
+                >It’s a Royal Experience</span
+              >
+            </h2>
+            <p class="text-[#713F3F] py-5 sm:text-lg leading-relaxed">
+              In traditional Indian architecture, a
+              <strong class="text-[#86363b]">Jharokha</strong> is an intricately
+              carved overhanging window—a serene vantage point where beauty,
+              light, and grace meet the world. We founded
+              <strong class="text-[#86363b]">Jharokha Unisex Salon</strong> with
+              that very spirit in mind.
+            </p>
+            <p class="text-[#713F3F] sm:text-lg leading-relaxed">
+              We believe beauty is never about masking who you are—it is about
+              unveiling your finest, most confident self. Whether you step in
+              for a bespoke haircut, a rejuvenating Ayurvedic-inspired facial,
+              precision beard grooming, or complete bridal artistry, every
+              ritual is tailored to both men and women with warmth and care.
+            </p>
+            <div
+              class="my-5 bg-[#fdf8f7]/70 border-l-4 border-[#B59410] rounded-r-2xl p-5"
+            >
+              <p
+                class="font-['Playfair_Display'] italic text-[#86363b] text-lg"
+              >
+                “True luxury lies in unhurried attention, skilled hands, and
+                making every guest feel like royalty from the moment they cross
+                our threshold.”
+              </p>
+              <p
+                class="text-xs uppercase tracking-widest text-[#713F3F] font-semibold mt-2"
+              >
+                — The Founders, Jharokha Salon
+              </p>
+            </div>
+            <button class="py-3">
+              <a
+                href="services.html"
+                class="px-7 py-3 rounded-full bg-[#86363b] text-[#f4e1de] font-semibold hover:bg-[#713F3F] transition duration-300 shadow-md items-center gap-2"
+                >Explore Services <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </button>
+          </div>
+        </div>
+      </section>
+      <hr />
+      <!-- Crafted Around You section  -->
+      <section class="w-full bg-[#f4e1de] py-7">
+        <div class="max-w-[1536px] mx-auto py-10">
+          <div class="text-center max-w-3xl mx-auto mb-14">
+            <p
+              class="text-[#B59410] font-['Playfair_Display'] font-bold tracking-widest uppercase text-sm mb-2"
+            >
+              The Jharokha Promise
+            </p>
+            <h2
+              class="font-['Playfair_Display'] text-3xl sm:text-4xl md:text-5xl font-bold text-[#86363b]"
+            >
+              Crafted Around You
+            </h2>
+            <p class="text-[#713F3F] mt-3 text-base sm:text-lg">
+              Every detail of our salon is thoughtfully curated to harmonize
+              hygiene, artistry, and holistic relaxation.
+            </p>
+          </div>
+          <!-- cards  -->
+          <div
+            class="px-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8"
+          >
+            <!-- card 01 -->
+            <div
+              class="bg-[#fdf8f7] rounded-3xl p-7 border border-[#d9b690] shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 text-center"
+            >
+              <div
+                class="w-16 h-16 mx-auto rounded-full bg-[#fce1d3] border-2 border-[#86363b] flex items-center justify-center text-[#86363b] text-2xl mb-5"
+              >
+                <i class="fa-solid fa-scissors -rotate-90"></i>
+              </div>
+              <h3
+                class="font-['Playfair_Display'] text-xl font-bold text-[#86363b] mb-2"
+              >
+                Master Stylists
+              </h3>
+              <p class="text-[#713F3F] text-sm leading-relaxed">
+                Certified hair designers, makeup artists, and estheticians
+                trained in global trends and classic Indian bridal aesthetics.
+              </p>
+            </div>
+
+            <!-- card 02 -->
+            <div
+              class="bg-[#fdf8f7] rounded-3xl p-7 border border-[#d9b690] shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 text-center"
+            >
+              <div
+                class="w-16 h-16 mx-auto rounded-full bg-[#fce1d3] border-2 border-[#86363b] flex items-center justify-center text-[#B59410] text-2xl mb-5"
+              >
+                <i class="fa-solid fa-spa"></i>
+              </div>
+              <h3
+                class="font-['Playfair_Display'] text-xl font-bold text-[#86363b] mb-2"
+              >
+                Botanical & Luxury Formulas
+              </h3>
+              <p class="text-[#713F3F] text-sm leading-relaxed">
+                We partner exclusively with dermatologist-tested, cruelty-free
+                international and herbal formulations gentle on skin and hair.
+              </p>
+            </div>
+
+            <!-- card 03 -->
+            <div
+              class="bg-[#fdf8f7] rounded-3xl p-7 border border-[#d9b690] shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 text-center"
+            >
+              <div
+                class="w-16 h-16 mx-auto rounded-full bg-[#fce1d3] border-2 border-[#86363b] flex items-center justify-center text-[#86363b] text-2xl mb-5"
+              >
+                <i class="fa-solid fa-gem"></i>
+              </div>
+              <h3
+                class="font-['Playfair_Display'] text-xl font-bold text-[#86363b] mb-2"
+              >
+                Unisex Sanctuary
+              </h3>
+              <p class="text-[#713F3F] text-sm leading-relaxed">
+                Dedicated grooming lounges for men and serene beauty suites for
+                women, ensuring privacy, comfort, and personalized care.
+              </p>
+            </div>
+
+            <!-- card 04 -->
+            <div
+              class="bg-[#fdf8f7] rounded-3xl p-7 border border-[#d9b690] shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 text-center"
+            >
+              <div
+                class="w-16 h-16 mx-auto rounded-full bg-[#fce1d3] border-2 border-[#86363b] flex items-center justify-center text-[#B59410] text-2xl mb-5"
+              >
+                <i class="fa-solid fa-shield-heart"></i>
+              </div>
+              <h3
+                class="font-['Playfair_Display'] text-xl font-bold text-[#86363b] mb-2"
+              >
+                Hospital-Grade Hygiene
+              </h3>
+              <p class="text-[#713F3F] text-sm leading-relaxed">
+                Single-use disposables, UV-sterilized tools, and sanitized
+                stations after every single guest for complete peace of mind.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <hr />
+      <!-- directores section  -->
+      <section class="w-full bg-[#f4e1de] py-7">
+        <div class="max-w-[1536px] mx-auto py-10">
+          <div class="text-center max-w-3xl mx-auto mb-14">
+            <p
+              class="font-['Romanesco'] text-[34px] md:text-[42px] text-[#B59410] mb-2"
+            >
+              The Hands Behind the Magic
+            </p>
+            <h2
+              class="font-['Playfair_Display'] text-3xl sm:text-4xl md:text-5xl font-bold text-[#86363b]"
+            >
+              Meet Our Creative Directors
+            </h2>
+            <p class="text-[#713F3F] mt-3 text-base sm:text-lg">
+              Passionate artisans dedicated to understanding your hair texture,
+              skin tone, and personal style.
+            </p>
+          </div>
+          <!-- cards of directores -->
+          <div class="px-10 grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
+            <!-- card 01 -->
+            <div
+              class="group bg-[#fdf8f7] rounded-3xl p-5 border border-[#d9b690] hover:border-[#86363b] transition-all duration-500 text-center"
+            >
+              <div
+                class="w-48 h-56 mx-auto rounded-t-full rounded-b-2xl overflow-hidden border-4 border-[#c1806c] shadow-md mb-5"
+              >
+                <img
+                  src="images/Parul Garg 10.jpeg"
+                  alt=""
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+              <p
+                class="px-4 py-1 mx-25 rounded-full bg-[#fce1d3] text-[#86363b] text-xs font-bold tracking-wider uppercase mb-2"
+              >
+                Bridal & Makeup Lead
+              </p>
+              <h3
+                class="font-['Playfair_Display'] text-2xl font-bold text-[#86363b]"
+              >
+                Parul Garg
+              </h3>
+              <p class="text-[#713F3F] text-sm mt-2 leading-relaxed">
+                12+ years specializing in luminous airbrush bridal artistry,
+                editorial makeovers, and radiant skin prep.
+              </p>
+            </div>
+
+            <!-- card 02 -->
+            <div
+              class="group bg-[#fdf8f7] rounded-3xl p-5 border border-[#d9b690] hover:border-[#86363b] transition-all duration-500 text-center"
+            >
+              <div
+                class="w-48 h-56 mx-auto rounded-t-full rounded-b-2xl overflow-hidden border-4 border-[#c1806c] shadow-md mb-5"
+              >
+                <img
+                  src="images/Mickey Contractor.jpeg"
+                  alt=""
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+              <p
+                class="px-4 py-1 mx-15 rounded-full bg-[#fce1d3] text-[#86363b] text-xs font-bold tracking-wider uppercase mb-2"
+              >
+               Creative Hair & Grooming Director
+              </p>
+              <h3
+                class="font-['Playfair_Display'] text-2xl font-bold text-[#86363b]"
+              >
+                Mickey Contractor
+              </h3>
+              <p class="text-[#713F3F] text-sm mt-2 leading-relaxed">
+                Master of precision unisex haircuts, bespoke balayage transformations, and royal beard sculpting.
+              </p>
+            </div>
+
+            <!-- card 03 -->
+            <div
+              class="group bg-[#fdf8f7] rounded-3xl p-5 border border-[#d9b690] hover:border-[#86363b] transition-all duration-500 text-center"
+            >
+              <div
+                class="w-48 h-56 mx-auto rounded-t-full rounded-b-2xl overflow-hidden border-4 border-[#c1806c] shadow-md mb-5"
+              >
+                <img
+                  src="images/kavita joshi.jpeg"
+                  alt=""
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+              <p
+                class="px-4 py-1 mx-25 rounded-full bg-[#fce1d3] text-[#86363b] text-xs font-bold tracking-wider uppercase mb-2"
+              >
+                Skin & Spa Specialist
+              </p>
+              <h3
+                class="font-['Playfair_Display'] text-2xl font-bold text-[#86363b]"
+              >
+                Kavita Joshi
+              </h3>
+              <p class="text-[#713F3F] text-sm mt-2 leading-relaxed">
+                Expert in clinical hydrafacials, keratin hair therapy, and restorative aromatherapy spa rituals.
+              </p>
+            </div>
+
+
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer  -->
+    <footer
+      class="w-full bg-[#4a2225] px-5 sm:px-15 border-t border-t-5 border-[#B59410] text-[#f4e1de]/80"
+    >
+      <div class="max-w-[1536px] mx-auto">
+        <div class="py-10 grid grid-cols-1 sm:grid-cols-3 sm:gap-10 lg:gap-30">
+          <!-- logo and social icons  -->
+          <div>
+            <p class="font-[Romanesco] text-[40px] text-[#f4e1de]">JHAROKHA</p>
+            <p class="text-md">
+              The Place Of Beauty — A luxury unisex salon blending royal Indian
+              warmth with contemporary hair, skin, nail, and bridal artistry.
+            </p>
+            <div class="flex gap-5 text-[20px] py-5">
+              <div
+                class="border rounded-full p-1 px-1.5 hover:bg-[#86363b] duration-300"
+              >
+                <a href="https://www.instagram.com/"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+              </div>
+              <div
+                class="border rounded-full p-1 px-1.5 hover:bg-[#86363b] duration-300"
+              >
+                <a href="https://www.facebook.com/"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+              </div>
+              <div
+                class="border rounded-full p-1 px-1.5 hover:bg-[#86363b] duration-300"
+              >
+                <a href="https://web.whatsapp.com/login/"
+                  ><i class="fa-brands fa-whatsapp"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <!-- quick links -->
+          <div>
+            <p
+              class="font-['Playfair_Display'] text-lg font-bold text-[#d9b690] mb-4"
+            >
+              Quick Links
+            </p>
+            <ul class="text-md">
+              <li class="mb-2">
+                <a class="hover:text-[#B59410] duration-300" href="index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="mb-2">
+                <a class="text-[#B59410] duration-300" href="about.html"
+                  >About Us</a
+                >
+              </li>
+              <li class="mb-2">
+                <a class="hover:text-[#B59410] duration-300" href="service.html"
+                  >Service Offerings</a
+                >
+              </li>
+              <li class="mb-2">
+                <a class="hover:text-[#B59410] duration-300" href="pricing.html"
+                  >Packages & Pricing</a
+                >
+              </li>
+              <li class="mb-2">
+                <a class="hover:text-[#B59410] duration-300" href="contact.html"
+                  >Contact & Location</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- visit us  -->
+          <div>
+            <p
+              class="font-['Playfair_Display'] text-lg font-bold text-[#d9b690] mb-4"
+            >
+              Visit Us
+            </p>
+            <ul class="text-md">
+              <li class="mb-2">
+                <i class="fa-solid fa-location-dot text-[#B59410]"></i> 24
+                Heritage Plaza, C-Scheme, Jaipur, Rajasthan
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-phone text-[#B59410]"></i> +91 98765 43210
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-clock text-[#B59410]"></i> Mon – Sun:
+                10:00 AM – 8:30 PM
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <div class="text-center py-5 text-[14px]">
+          <p>
+            © 2026 Jharokha Unisex Salon — The Place Of Beauty. All Rights
+            Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
