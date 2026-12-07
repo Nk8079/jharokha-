@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>jharokha-The Place Of Beauty</title>
     <link rel="icon" type="image/png" href="images/tab22.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -31,8 +31,515 @@
       rel="stylesheet"
     />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-</head>
-<body>
-    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d426.00406300842366!2d75.79554875427873!3d26.862704396827542!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db5eb3f62c46b%3A0x1520669008d3a150!2sWsCube%20Tech%20%E2%80%93%20Career%20School%2C%20Jaipur!5e1!3m2!1sen!2sin!4v1796488359519!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-</body>
+  </head>
+  <body>
+    <!-- header  -->
+    <header class="bg-[#f4e1de] sticky top-0 z-1">
+      <div
+        class="border-red border-b-2 max-w-[1536px] mx-auto text-[30px] font-[Romanesco] text-[#86363b] py-3 px-5 sm:px-10 flex justify-between items-center"
+      >
+        <div class="flex gap-2 items-center bg-[#F4elde]">
+          <a href="index.html"
+            ><img class="w-12" src="images/tab-2.png" alt="logo"
+          /></a>
+          <a href="index.html"><p>JHAROKHA</p></a>
+        </div>
+        <div>
+          <ul class="hidden sm:flex gap-6 text-[25px]">
+            <li
+              class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de] cursor-pointer"
+            >
+              <a href="index.html">Home</a>
+            </li>
+            <li
+              class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de] cursor-pointer"
+            >
+              <a href="about.html">About</a>
+            </li>
+            <li
+              class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de] cursor-pointer"
+            >
+              <a href="services.html">Services</a>
+            </li>
+            <li
+              class="px-4 rounded-full border transition duration-700 hover:bg-[#86363b] hover:text-[#f4e1de] cursor-pointer"
+            >
+              <a href="pricing.html">Pricing</a>
+            </li>
+            <li
+              class="px-4 rounded-full border transition duration-700 bg-[#86363b] text-[#f4e1de] cursor-pointer"
+            >
+              <a href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+        <div class="bg-[#F4elde] sm:hidden">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </header>
+    <main>
+      <!-- hero section  -->
+      <section class="w-full bg-[#f4e1de] py-10 sm:py-20 text-center">
+        <div class="max-w-[1536px] mx-auto">
+          <p class="text-[#86363b] font-semibold mb-6">
+            <a href="index.html">Home</a>
+            <i class="fa-solid fa-diamond text-[10px] text-[#B59410]"></i>
+            <span class="font-bold">Contact</span>
+          </p>
+          <p
+            class="font-['Romanesco'] text-[34px] md:text-[42px] text-[#B59410] mb-2"
+          >
+            The Place Of Beauty
+          </p>
+          <h1
+            class="font-['Bodoni_Moda'] text-4xl sm:text-5xl md:text-6xl font-bold text-[#86363b]"
+          >
+            Connect With Jharokha
+          </h1>
+          <p
+            class="font-['Playfair_Display'] py-5 font-bold tracking-widest text-xs sm:text-sm sm:text-base uppercase text-[#86363b]"
+          >
+            ------ Personal Concierge
+            <i class="fa-solid fa-diamond text-[10px] text-[#B59410]"></i>
+            Bridal & Salon Bookings ------
+          </p>
+          <p
+            class="text-[#713F3F] text-base sm:text-lg md:text-xl lg:px-103 leading-relaxed"
+          >
+            Whether you are planning a royal bridal suite, reserving a grooming
+            session, or seeking hair and skin guidance in Jaipur, our concierge
+            is delighted to assist you.
+          </p>
+        </div>
+      </section>
+      <hr />
+
+      <!-- cords and form section  -->
+      <section class="w-full bg-[#f4e1de] py-10">
+        <div class="max-w-[1536px] mx-auto px-10">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- card 01 -->
+            <div
+              class="bg-white rounded-3xl p-6 border-2 border-[#d9b690] hover:border-[#86363b] shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+            >
+              <div>
+                <div
+                  class="w-12 h-12 rounded-2xl bg-[#fce1d3] border border-[#86363b]/40 text-[#86363b] flex items-center justify-center text-xl mb-4"
+                >
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <span
+                  class="text-[11px] font-bold uppercase tracking-widest text-[#B59410]"
+                  >Studio Location</span
+                >
+                <h2
+                  class="font-['Playfair_Display'] text-xl font-bold text-[#86363b] mt-1"
+                >
+                  C-Scheme &amp; MI Road, Jaipur
+                </h2>
+                <p class="text-sm text-[#713F3F] mt-2 leading-relaxed">
+                  Jharokha Heritage Courtyard, 42 Panch Batti Marg, C-Scheme,
+                  Jaipur, Rajasthan 302001
+                </p>
+              </div>
+            </div>
+
+            <!-- card 02 -->
+            <div
+              class="bg-white rounded-3xl p-6 border-2 border-[#d9b690] hover:border-[#86363b] shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+            >
+              <div>
+                <div
+                  class="w-12 h-12 rounded-2xl bg-[#fce1d3] border border-[#86363b]/40 text-[#86363b] flex items-center justify-center text-xl mb-4"
+                >
+                  <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <span
+                  class="text-[11px] font-bold uppercase tracking-widest text-[#B59410]"
+                  >Phone & WhatsApp</span
+                >
+                <h2
+                  class="font-['Playfair_Display'] text-xl font-bold text-[#86363b] mt-1"
+                >
+                  +91 98765 43210
+                </h2>
+                <p class="text-sm text-[#713F3F] mt-2 leading-relaxed">
+                  Direct salon desk and bridal coordination line for instant
+                  slot checks and stylist callbacks.
+                </p>
+              </div>
+            </div>
+
+            <!-- card 03 -->
+            <div
+              class="bg-white rounded-3xl p-6 border-2 border-[#d9b690] hover:border-[#86363b] shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+            >
+              <div>
+                <div
+                  class="w-12 h-12 rounded-2xl bg-[#fce1d3] border border-[#86363b]/40 text-[#86363b] flex items-center justify-center text-xl mb-4"
+                >
+                  <i class="fa-solid fa-envelope-open-text"></i>
+                </div>
+                <span
+                  class="text-[11px] font-bold uppercase tracking-widest text-[#B59410]"
+                  >Email Desk</span
+                >
+                <h2
+                  class="font-['Playfair_Display'] text-xl font-bold text-[#86363b] mt-1"
+                >
+                  concierge@jharokhasalon.in
+                </h2>
+                <p class="text-sm text-[#713F3F] mt-2 leading-relaxed">
+                  Ideal for wedding trousseaus, family event bookings, privilege
+                  cards, and collaboration notes.
+                </p>
+              </div>
+            </div>
+
+            <!-- card 04 -->
+            <div
+              class="bg-white rounded-3xl p-6 border-2 border-[#d9b690] hover:border-[#86363b] shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+            >
+              <div>
+                <div
+                  class="w-12 h-12 rounded-2xl bg-[#fce1d3] border border-[#86363b]/40 text-[#86363b] flex items-center justify-center text-xl mb-4"
+                >
+                  <i class="fa-solid fa-clock"></i>
+                </div>
+                <span
+                  class="text-[11px] font-bold uppercase tracking-widest text-[#B59410]"
+                  >Opening Hours</span
+                >
+                <h2
+                  class="font-['Playfair_Display'] text-xl font-bold text-[#86363b] mt-1"
+                >
+                  Mon – Sun: 10 AM – 8:30 PM
+                </h2>
+                <p class="text-sm text-[#713F3F] mt-2 leading-relaxed">
+                  Open Tuesday through Sunday for unisex salon & spa services.
+                  Monday reserved for Bridal & VIP appointments.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- form part  -->
+          <div
+            class="py-20 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10 items-start"
+          >
+            <!-- left form  -->
+            <div
+              class="lg:col-span-7 bg-white rounded-3xl border-2 border-[#c1806c] p-6 sm:p-10 shadow-lg"
+            >
+              <div class="border-b border-[#d9b690] pb-5 mb-7">
+                <p
+                  class="font-['Romanesco'] text-[34px] text-[#B59410] leading-none"
+                >
+                  Write To Our Concierge
+                </p>
+                <h2
+                  class="font-['Playfair_Display'] text-2xl sm:text-3xl font-bold text-[#86363b] mt-1"
+                >
+                  Appointment &amp; Beauty Inquiry Form
+                </h2>
+                <p class="text-sm text-[#713F3F] mt-1.5">
+                  Share your preferred ritual, bridal celebration dates, or
+                  questions below. We respond within 2 business hours.
+                </p>
+              </div>
+
+              <form id="contact-inquiry-form" class="p-y-5">
+                <!-- Name & Phone/WhatsApp -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label
+                      for="guest-name"
+                      class="block text-xs font-bold uppercase tracking-wider text-[#713F3F] mb-1.5"
+                    >
+                      Full Name <span class="text-red-900">*</span>
+                    </label>
+                    <input
+                      id="guest-name"
+                      type="text"
+                      required
+                      placeholder="e.g., Ananya Shekhawat"
+                      class="w-full px-4 py-3 rounded-2xl border border-[#d9b690] bg-[#FAF3EF]/60 focus:bg-white focus:outline-none focus:border-[#86363b] text-sm text-[#4a2225] transition"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      for="guest-phone"
+                      class="block text-xs font-bold uppercase tracking-wider text-[#713F3F] mb-1.5"
+                    >
+                      Phone / WhatsApp <span class="text-red-900">*</span>
+                    </label>
+                    <input
+                      id="guest-phone"
+                      type="tel"
+                      required
+                      placeholder="+91 98290 41720"
+                      class="w-full px-4 py-3 rounded-2xl border border-[#d9b690] bg-[#FAF3EF]/60 focus:bg-white focus:outline-none focus:border-[#86363b] text-sm text-[#4a2225] transition"
+                    />
+                  </div>
+                </div>
+
+                <!-- Email & Inquiry Topic -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label
+                      for="guest-email"
+                      class="block text-xs font-bold uppercase tracking-wider text-[#713F3F] mb-1.5"
+                    >
+                      Email Address <span class="text-red-900">*</span>
+                    </label>
+                    <input
+                      id="guest-email"
+                      type="email"
+                      required
+                      placeholder="you@example.com"
+                      class="w-full px-4 py-3 rounded-2xl border border-[#d9b690] bg-[#FAF3EF]/60 focus:bg-white focus:outline-none focus:border-[#86363b] text-sm text-[#4a2225] transition"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      for="inquiry-topic"
+                      class="block text-xs font-bold uppercase tracking-wider text-[#713F3F] mb-1.5"
+                    >
+                      Inquiry Topic
+                    </label>
+                    <select
+                      id="inquiry-topic"
+                      class="w-full px-4 py-3 rounded-2xl border border-[#d9b690] bg-[#FAF3EF]/60 focus:bg-white focus:outline-none focus:border-[#86363b] text-sm font-medium text-[#86363b] transition cursor-pointer"
+                    >
+                      <option value="General Inquiry">General Inquiry</option>
+                      <option value="Bridal & Event Bookings">
+                        Bridal &amp; Event Bookings
+                      </option>
+                      <option value="Membership & Gift Vouchers">
+                        Membership &amp; Gift Vouchers
+                      </option>
+                      <option value="Feedback & Care">
+                        Feedback &amp; Care
+                      </option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Preferred Service / Package -->
+                <div>
+                  <label
+                    for="preferred-service"
+                    class="block text-xs font-bold uppercase tracking-wider text-[#713F3F] mb-1.5"
+                  >
+                    Preferred Service or Package
+                  </label>
+                  <select
+                    id="preferred-service"
+                    class="w-full px-4 py-3 rounded-2xl border border-[#d9b690] bg-[#FAF3EF]/60 focus:bg-white focus:outline-none focus:border-[#86363b] text-sm font-medium text-[#4a2225] transition cursor-pointer"
+                  >
+                    <option value="Haircuts, Styling & Smoothening">
+                      Haircuts, Styling &amp; Smoothening
+                    </option>
+                    <option value="Skin Care, De-Tan & Facials">
+                      Skin Care, De-Tan &amp; Facials
+                    </option>
+                    <option value="Rajputana Bridal & Event Makeup">
+                      Rajputana Bridal &amp; Event Makeup
+                    </option>
+                    <option value="Men's Beard Sculpting & Royal Shave">
+                      Men's Beard Sculpting &amp; Royal Shave
+                    </option>
+                    <option value="Nail Artistry & Holistic Spa Rituals">
+                      Nail Artistry &amp; Holistic Spa Rituals
+                    </option>
+                    <option value="Maharani / Maharaja / Weekend Combo Package">
+                      Maharani / Maharaja / Weekend Combo Package
+                    </option>
+                    <option value="Privilege Membership or Gift Voucher">
+                      Privilege Membership or Gift Voucher
+                    </option>
+                  </select>
+                </div>
+
+                <!-- Preferred Date & Time Slot -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label
+                      for="preferred-date"
+                      class="block text-xs font-bold uppercase tracking-wider text-[#713F3F] mb-1.5"
+                    >
+                      Preferred Date
+                    </label>
+                    <input
+                      id="preferred-date"
+                      type="date"
+                      class="w-full px-4 py-3 rounded-2xl border border-[#d9b690] bg-[#FAF3EF]/60 focus:bg-white focus:outline-none focus:border-[#86363b] text-sm text-[#4a2225] transition"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      for="preferred-slot"
+                      class="block text-xs font-bold uppercase tracking-wider text-[#713F3F] mb-1.5"
+                    >
+                      Preferred Time Slot
+                    </label>
+                    <select
+                      id="preferred-slot"
+                      class="w-full px-4 py-3 rounded-2xl border border-[#d9b690] bg-[#FAF3EF]/60 focus:bg-white focus:outline-none focus:border-[#86363b] text-sm text-[#4a2225] transition cursor-pointer"
+                    >
+                      <option value="10:00 AM – 12:30 PM (Morning)">
+                        10:00 AM – 12:30 PM (Morning)
+                      </option>
+                      <option value="12:30 PM – 03:30 PM (Afternoon)">
+                        12:30 PM – 03:30 PM (Afternoon)
+                      </option>
+                      <option value="03:30 PM – 06:00 PM (Evening)">
+                        03:30 PM – 06:00 PM (Evening)
+                      </option>
+                      <option value="06:00 PM – 08:30 PM (Late Evening)">
+                        06:00 PM – 08:30 PM (Late Evening)
+                      </option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Message Box -->
+                <div>
+                  <label
+                    for="guest-message"
+                    class="block text-xs font-bold uppercase tracking-wider text-[#713F3F] mb-1.5"
+                  >
+                    Your Message or Event Details
+                    <span class="text-red-900">*</span>
+                  </label>
+                  <textarea
+                    id="guest-message"
+                    rows="4"
+                    required
+                    placeholder="Tell us about your hair/skin goals, wedding dates, guest count, or any special requests..."
+                    class="w-full px-4 py-3 rounded-2xl border border-[#d9b690] bg-[#FAF3EF]/60 focus:bg-white focus:outline-none focus:border-[#86363b] text-sm text-[#4a2225] transition"
+                  ></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  class="w-full sm:w-auto px-9 py-3.5 rounded-full bg-[#86363b] hover:bg-[#713F3F] text-[#f4e1de] font-bold text-sm transition duration-300 shadow-md inline-flex items-center justify-center sm:gap-2.5 cursor-pointer"
+                >
+                  Send Inquiry To Concierge
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer  -->
+    <footer
+      class="w-full bg-[#4a2225] px-5 sm:px-15 border-t border-t-5 border-[#B59410] text-[#f4e1de]/80"
+    >
+      <div class="max-w-[1536px] mx-auto">
+        <div class="py-10 grid grid-cols-1 sm:grid-cols-3 sm:gap-10 lg:gap-30">
+          <!-- logo and social icons  -->
+          <div>
+            <p class="font-[Romanesco] text-[40px] text-[#f4e1de]">JHAROKHA</p>
+            <p class="text-md">
+              The Place Of Beauty — A luxury unisex salon blending royal Indian
+              warmth with contemporary hair, skin, nail, and bridal artistry.
+            </p>
+            <div class="flex gap-5 text-[20px] py-5">
+              <div
+                class="border rounded-full p-1 px-1.5 hover:bg-[#86363b] duration-300"
+              >
+                <a href="https://www.instagram.com/"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+              </div>
+              <div
+                class="border rounded-full p-1 px-1.5 hover:bg-[#86363b] duration-300"
+              >
+                <a href="https://www.facebook.com/"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+              </div>
+              <div
+                class="border rounded-full p-1 px-1.5 hover:bg-[#86363b] duration-300"
+              >
+                <a href="https://web.whatsapp.com/login/"
+                  ><i class="fa-brands fa-whatsapp"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <!-- quick links -->
+          <div>
+            <p
+              class="font-['Playfair_Display'] text-lg font-bold text-[#d9b690] mb-4"
+            >
+              Quick Links
+            </p>
+            <ul class="text-md">
+              <li class="mb-2">
+                <a class="hover:text-[#B59410] duration-300" href="index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="mb-2">
+                <a class="hover:text-[#B59410] duration-300" href="about.html"
+                  >About Us</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  class="hover:text-[#B59410] duration-300"
+                  href="services.html"
+                  >Service Offerings</a
+                >
+              </li>
+              <li class="mb-2">
+                <a class="hover:text-[#B59410] duration-300" href="pricing.html"
+                  >Packages & Pricing</a
+                >
+              </li>
+              <li class="mb-2">
+                <a class="text-[#B59410] duration-300" href="contact.html"
+                  >Contact & Location</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- visit us  -->
+          <div>
+            <p
+              class="font-['Playfair_Display'] text-lg font-bold text-[#d9b690] mb-4"
+            >
+              Visit Us
+            </p>
+            <ul class="text-md">
+              <li class="mb-2">
+                <i class="fa-solid fa-location-dot text-[#B59410]"></i> 24
+                Heritage Plaza, C-Scheme, Jaipur, Rajasthan
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-phone text-[#B59410]"></i> +91 98765 43210
+              </li>
+              <li class="mb-2">
+                <i class="fa-solid fa-clock text-[#B59410]"></i> Mon – Sun:
+                10:00 AM – 8:30 PM
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <div class="text-center py-5 text-[14px]">
+          <p>
+            © 2026 Jharokha Unisex Salon — The Place Of Beauty. All Rights
+            Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
